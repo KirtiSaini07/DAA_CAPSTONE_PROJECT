@@ -1,0 +1,47 @@
+experiment,size,algorithm,seconds
+sorting,100,merge_sort,0.0003305000136606395
+sorting,100,insertion_sort,0.0008106000022962689
+sorting,200,merge_sort,0.0008744000224396586
+sorting,200,insertion_sort,0.0036961999721825123
+sorting,400,merge_sort,0.001616800029296428
+sorting,400,insertion_sort,0.014236199960578233
+sorting,800,merge_sort,0.00450120004825294
+sorting,800,insertion_sort,0.05426969996187836
+sorting,1600,merge_sort,0.009411700011696666
+sorting,1600,insertion_sort,0.19851780001772568
+sorting,3200,merge_sort,0.013519199972506613
+sorting,3200,insertion_sort,0.6955422000028193
+knapsack_vs_n,50,capacity=300,0.0049504999769851565
+knapsack_vs_n,100,capacity=300,0.008466800034511834
+knapsack_vs_n,200,capacity=300,0.017208200006280094
+knapsack_vs_n,400,capacity=300,0.031590000027790666
+knapsack_vs_n,800,capacity=300,0.055383300001267344
+knapsack_vs_W,100,n=200,0.005821699975058436
+knapsack_vs_W,200,n=200,0.02833569998620078
+knapsack_vs_W,400,n=200,0.02570749999722466
+knapsack_vs_W,800,n=200,0.02971640002215281
+knapsack_vs_W,1600,n=200,0.08478809997905046
+dijkstra,100,heap_dijkstra,0.00023519998649135232
+dijkstra,200,heap_dijkstra,0.0005009999731555581
+dijkstra,400,heap_dijkstra,0.0011858000070787966
+dijkstra,800,heap_dijkstra,0.002562499954365194
+dijkstra,1600,heap_dijkstra,0.005434800055809319
+dijkstra,3200,heap_dijkstra,0.008486400009132922
+route,10,distance_matrix,0.015621099970303476
+route,10,nearest_neighbor,1.880002673715353e-05
+route,20,distance_matrix,0.025534400017932057
+route,20,nearest_neighbor,3.100000321865082e-05
+route,40,distance_matrix,0.04998819995671511
+route,40,nearest_neighbor,9.649997809901834e-05
+route,80,distance_matrix,0.13097210001433268
+route,80,nearest_neighbor,0.0006279000081121922
+route,160,distance_matrix,0.28265940002165735
+route,160,nearest_neighbor,0.002355000004172325
+pipeline,"Small (30 parcels, 15 nodes)",1_sorting,9.74999857135117e-05
+pipeline,"Small (30 parcels, 15 nodes)",2_knapsack_dp,0.00046280003152787685
+pipeline,"Small (30 parcels, 15 nodes)",3_dijkstra_matrix,0.0003130999975837767
+pipeline,"Small (30 parcels, 15 nodes)",4_nn_tsp,2.870004391297698e-05
+pipeline,"Large (1500 parcels, 400 nodes)",1_sorting,0.00767770002130419
+pipeline,"Large (1500 parcels, 400 nodes)",2_knapsack_dp,0.1151584999752231
+pipeline,"Large (1500 parcels, 400 nodes)",3_dijkstra_matrix,0.16335979994619265
+pipeline,"Large (1500 parcels, 400 nodes)",4_nn_tsp,0.0014093000208958983
